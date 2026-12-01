@@ -1,0 +1,1703 @@
+{
+  "version": "1.0",
+  "idioma": "es-BO",
+  "uso": "Practica educativa; no diagnostica ni trata. Contenido pendiente de revision pedagogica y validacion de audio.",
+  "total": 45,
+  "taxonomia": {
+    "VIS_BD": {
+      "nombre": "Confusión visual b/d",
+      "refuerzo": "Diferenciación de b y d"
+    },
+    "VIS_PQ": {
+      "nombre": "Confusión visual p/q",
+      "refuerzo": "Diferenciación de p y q"
+    },
+    "FON": {
+      "nombre": "Asociación sonido-letra incorrecta",
+      "refuerzo": "Asociación grafema-fonema"
+    },
+    "SIL_INV": {
+      "nombre": "Inversión de sílabas",
+      "refuerzo": "Ordenamiento silábico"
+    },
+    "SIL_OMI": {
+      "nombre": "Omisión de sílabas",
+      "refuerzo": "Segmentación silábica"
+    },
+    "SIL_SUB": {
+      "nombre": "Sustitución de sílabas",
+      "refuerzo": "Reconocimiento de sílabas"
+    },
+    "LET_OMI": {
+      "nombre": "Omisión de letras",
+      "refuerzo": "Completar palabras"
+    },
+    "LET_INV": {
+      "nombre": "Inversión de letras",
+      "refuerzo": "Orden de letras"
+    },
+    "LET_SUB": {
+      "nombre": "Sustitución de letras",
+      "refuerzo": "Reconocimiento y escritura"
+    },
+    "ORT": {
+      "nombre": "Error ortográfico",
+      "refuerzo": "Práctica ortográfica"
+    },
+    "OTRO": {
+      "nombre": "Otro error",
+      "refuerzo": "Práctica general"
+    }
+  },
+  "estadosNoError": [
+    "CORRECTO",
+    "SIN_RESPUESTA",
+    "FALLO_TECNICO"
+  ],
+  "ejercicios": [
+    {
+      "id": "LEC-001",
+      "tipo": "letras_sonidos",
+      "nivel": 1,
+      "habilidad": "vocal_inicial",
+      "enunciado": "Escucha la palabra. Elige la vocal con la que empieza.",
+      "estimulo": null,
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "e",
+          "tipoError": "FON"
+        },
+        {
+          "id": "b",
+          "texto": "o",
+          "tipoError": "FON"
+        },
+        {
+          "id": "c",
+          "texto": "a",
+          "tipoError": null
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "a",
+      "respuestaCorrectaId": "c",
+      "etiquetasError": [
+        "FON"
+      ],
+      "retroalimentacion": "Abeja empieza con a.",
+      "audioObjetivo": "abeja"
+    },
+    {
+      "id": "LEC-002",
+      "tipo": "letras_sonidos",
+      "nivel": 1,
+      "habilidad": "vocal_inicial",
+      "enunciado": "Escucha la palabra. Elige la vocal con la que empieza.",
+      "estimulo": null,
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "i",
+          "tipoError": "FON"
+        },
+        {
+          "id": "b",
+          "texto": "e",
+          "tipoError": null
+        },
+        {
+          "id": "c",
+          "texto": "a",
+          "tipoError": "FON"
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "e",
+      "respuestaCorrectaId": "b",
+      "etiquetasError": [
+        "FON"
+      ],
+      "retroalimentacion": "Escuela empieza con e.",
+      "audioObjetivo": "escuela"
+    },
+    {
+      "id": "LEC-003",
+      "tipo": "letras_sonidos",
+      "nivel": 1,
+      "habilidad": "vocal_inicial",
+      "enunciado": "Escucha la palabra. Elige la vocal con la que empieza.",
+      "estimulo": null,
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "i",
+          "tipoError": null
+        },
+        {
+          "id": "b",
+          "texto": "e",
+          "tipoError": "FON"
+        },
+        {
+          "id": "c",
+          "texto": "u",
+          "tipoError": "FON"
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "i",
+      "respuestaCorrectaId": "a",
+      "etiquetasError": [
+        "FON"
+      ],
+      "retroalimentacion": "Isla empieza con i.",
+      "audioObjetivo": "isla"
+    },
+    {
+      "id": "LEC-004",
+      "tipo": "letras_sonidos",
+      "nivel": 1,
+      "habilidad": "vocal_inicial",
+      "enunciado": "Escucha la palabra. Elige la vocal con la que empieza.",
+      "estimulo": null,
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "a",
+          "tipoError": "FON"
+        },
+        {
+          "id": "b",
+          "texto": "u",
+          "tipoError": "FON"
+        },
+        {
+          "id": "c",
+          "texto": "o",
+          "tipoError": null
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "o",
+      "respuestaCorrectaId": "c",
+      "etiquetasError": [
+        "FON"
+      ],
+      "retroalimentacion": "Oso empieza con o.",
+      "audioObjetivo": "oso"
+    },
+    {
+      "id": "LEC-005",
+      "tipo": "letras_sonidos",
+      "nivel": 1,
+      "habilidad": "vocal_inicial",
+      "enunciado": "Escucha la palabra. Elige la vocal con la que empieza.",
+      "estimulo": null,
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "o",
+          "tipoError": "FON"
+        },
+        {
+          "id": "b",
+          "texto": "u",
+          "tipoError": null
+        },
+        {
+          "id": "c",
+          "texto": "i",
+          "tipoError": "FON"
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "u",
+      "respuestaCorrectaId": "b",
+      "etiquetasError": [
+        "FON"
+      ],
+      "retroalimentacion": "Uva empieza con u.",
+      "audioObjetivo": "uva"
+    },
+    {
+      "id": "LEC-006",
+      "tipo": "letras_sonidos",
+      "nivel": 2,
+      "habilidad": "consonante_inicial",
+      "enunciado": "Escucha la palabra. Elige la letra con la que empieza.",
+      "estimulo": null,
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "m",
+          "tipoError": null
+        },
+        {
+          "id": "b",
+          "texto": "n",
+          "tipoError": "FON"
+        },
+        {
+          "id": "c",
+          "texto": "s",
+          "tipoError": "FON"
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "m",
+      "respuestaCorrectaId": "a",
+      "etiquetasError": [
+        "FON"
+      ],
+      "retroalimentacion": "Mesa empieza con m.",
+      "audioObjetivo": "mesa"
+    },
+    {
+      "id": "LEC-007",
+      "tipo": "letras_sonidos",
+      "nivel": 2,
+      "habilidad": "consonante_inicial",
+      "enunciado": "Escucha la palabra. Elige la letra con la que empieza.",
+      "estimulo": null,
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "t",
+          "tipoError": "FON"
+        },
+        {
+          "id": "b",
+          "texto": "m",
+          "tipoError": "FON"
+        },
+        {
+          "id": "c",
+          "texto": "p",
+          "tipoError": null
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "p",
+      "respuestaCorrectaId": "c",
+      "etiquetasError": [
+        "FON"
+      ],
+      "retroalimentacion": "Papa empieza con p.",
+      "audioObjetivo": "papa"
+    },
+    {
+      "id": "LEC-008",
+      "tipo": "letras_sonidos",
+      "nivel": 2,
+      "habilidad": "consonante_inicial",
+      "enunciado": "Escucha la palabra. Elige la letra con la que empieza.",
+      "estimulo": null,
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "n",
+          "tipoError": "FON"
+        },
+        {
+          "id": "b",
+          "texto": "l",
+          "tipoError": null
+        },
+        {
+          "id": "c",
+          "texto": "r",
+          "tipoError": "FON"
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "l",
+      "respuestaCorrectaId": "b",
+      "etiquetasError": [
+        "FON"
+      ],
+      "retroalimentacion": "Luna empieza con l.",
+      "audioObjetivo": "luna"
+    },
+    {
+      "id": "LEC-009",
+      "tipo": "letras_sonidos",
+      "nivel": 2,
+      "habilidad": "consonante_inicial",
+      "enunciado": "Escucha la palabra. Elige la letra con la que empieza.",
+      "estimulo": null,
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "s",
+          "tipoError": null
+        },
+        {
+          "id": "b",
+          "texto": "f",
+          "tipoError": "FON"
+        },
+        {
+          "id": "c",
+          "texto": "m",
+          "tipoError": "FON"
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "s",
+      "respuestaCorrectaId": "a",
+      "etiquetasError": [
+        "FON"
+      ],
+      "retroalimentacion": "Sapo empieza con s.",
+      "audioObjetivo": "sapo"
+    },
+    {
+      "id": "LEC-010",
+      "tipo": "letras_sonidos",
+      "nivel": 2,
+      "habilidad": "consonante_inicial",
+      "enunciado": "Escucha la palabra. Elige la letra con la que empieza.",
+      "estimulo": null,
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "s",
+          "tipoError": "FON"
+        },
+        {
+          "id": "b",
+          "texto": "p",
+          "tipoError": "FON"
+        },
+        {
+          "id": "c",
+          "texto": "f",
+          "tipoError": null
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "f",
+      "respuestaCorrectaId": "c",
+      "etiquetasError": [
+        "FON"
+      ],
+      "retroalimentacion": "Foca empieza con f.",
+      "audioObjetivo": "foca"
+    },
+    {
+      "id": "LEC-011",
+      "tipo": "letras_sonidos",
+      "nivel": 3,
+      "habilidad": "discriminacion_visual",
+      "enunciado": "Mira la letra de arriba. Elige la letra igual.",
+      "estimulo": "b",
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "p",
+          "tipoError": "OTRO"
+        },
+        {
+          "id": "b",
+          "texto": "b",
+          "tipoError": null
+        },
+        {
+          "id": "c",
+          "texto": "d",
+          "tipoError": "VIS_BD"
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "b",
+      "respuestaCorrectaId": "b",
+      "etiquetasError": [
+        "VIS_BD",
+        "OTRO"
+      ],
+      "retroalimentacion": "La letra que buscamos es b. Mira su forma."
+    },
+    {
+      "id": "LEC-012",
+      "tipo": "letras_sonidos",
+      "nivel": 3,
+      "habilidad": "discriminacion_visual",
+      "enunciado": "Mira la letra de arriba. Elige la letra igual.",
+      "estimulo": "d",
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "d",
+          "tipoError": null
+        },
+        {
+          "id": "b",
+          "texto": "b",
+          "tipoError": "VIS_BD"
+        },
+        {
+          "id": "c",
+          "texto": "q",
+          "tipoError": "OTRO"
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "d",
+      "respuestaCorrectaId": "a",
+      "etiquetasError": [
+        "VIS_BD",
+        "OTRO"
+      ],
+      "retroalimentacion": "La letra que buscamos es d. Mira su forma."
+    },
+    {
+      "id": "LEC-013",
+      "tipo": "letras_sonidos",
+      "nivel": 3,
+      "habilidad": "discriminacion_visual",
+      "enunciado": "Mira la letra de arriba. Elige la letra igual.",
+      "estimulo": "p",
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "q",
+          "tipoError": "VIS_PQ"
+        },
+        {
+          "id": "b",
+          "texto": "b",
+          "tipoError": "OTRO"
+        },
+        {
+          "id": "c",
+          "texto": "p",
+          "tipoError": null
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "p",
+      "respuestaCorrectaId": "c",
+      "etiquetasError": [
+        "VIS_PQ",
+        "OTRO"
+      ],
+      "retroalimentacion": "La letra que buscamos es p. Mira su forma."
+    },
+    {
+      "id": "LEC-014",
+      "tipo": "letras_sonidos",
+      "nivel": 3,
+      "habilidad": "discriminacion_visual",
+      "enunciado": "Mira la letra de arriba. Elige la letra igual.",
+      "estimulo": "q",
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "d",
+          "tipoError": "OTRO"
+        },
+        {
+          "id": "b",
+          "texto": "q",
+          "tipoError": null
+        },
+        {
+          "id": "c",
+          "texto": "p",
+          "tipoError": "VIS_PQ"
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "q",
+      "respuestaCorrectaId": "b",
+      "etiquetasError": [
+        "VIS_PQ",
+        "OTRO"
+      ],
+      "retroalimentacion": "La letra que buscamos es q. Mira su forma."
+    },
+    {
+      "id": "LEC-015",
+      "tipo": "letras_sonidos",
+      "nivel": 3,
+      "habilidad": "discriminacion_visual",
+      "enunciado": "Mira la letra de arriba. Elige la letra igual.",
+      "estimulo": "b",
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "b",
+          "tipoError": null
+        },
+        {
+          "id": "b",
+          "texto": "d",
+          "tipoError": "VIS_BD"
+        },
+        {
+          "id": "c",
+          "texto": "q",
+          "tipoError": "OTRO"
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "b",
+      "respuestaCorrectaId": "a",
+      "etiquetasError": [
+        "VIS_BD",
+        "OTRO"
+      ],
+      "retroalimentacion": "La letra que buscamos es b. Mira su forma."
+    },
+    {
+      "id": "LEC-016",
+      "tipo": "construccion_palabras",
+      "nivel": 1,
+      "habilidad": "orden_y_segmentacion_silabica",
+      "enunciado": "Escucha la palabra y ordena las sílabas. Toca Listo al terminar.",
+      "estimulo": null,
+      "modoRespuesta": "ordenar_silabas",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "no-ma",
+          "tipoError": "SIL_INV"
+        },
+        {
+          "id": "b",
+          "texto": "ma",
+          "tipoError": "SIL_OMI"
+        },
+        {
+          "id": "c",
+          "texto": "ma-no",
+          "tipoError": null
+        }
+      ],
+      "mostrarOpciones": false,
+      "respuestaCorrecta": "ma-no",
+      "respuestaCorrectaId": "c",
+      "etiquetasError": [
+        "SIL_INV",
+        "SIL_OMI"
+      ],
+      "retroalimentacion": "Mano se forma con ma + no.",
+      "audioObjetivo": "mano",
+      "fichas": [
+        "no",
+        "ma"
+      ],
+      "etiquetaNoPrevista": "OTRO"
+    },
+    {
+      "id": "LEC-017",
+      "tipo": "construccion_palabras",
+      "nivel": 1,
+      "habilidad": "orden_y_segmentacion_silabica",
+      "enunciado": "Escucha la palabra y ordena las sílabas. Toca Listo al terminar.",
+      "estimulo": null,
+      "modoRespuesta": "ordenar_silabas",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "pa",
+          "tipoError": "SIL_OMI"
+        },
+        {
+          "id": "b",
+          "texto": "pa-pa",
+          "tipoError": null
+        },
+        {
+          "id": "c",
+          "texto": "pa-pa-pa",
+          "tipoError": "OTRO"
+        }
+      ],
+      "mostrarOpciones": false,
+      "respuestaCorrecta": "pa-pa",
+      "respuestaCorrectaId": "b",
+      "etiquetasError": [
+        "OTRO",
+        "SIL_OMI"
+      ],
+      "retroalimentacion": "Papa se forma con pa + pa.",
+      "audioObjetivo": "papa",
+      "fichas": [
+        "pa",
+        "pa",
+        "pa"
+      ],
+      "etiquetaNoPrevista": "OTRO"
+    },
+    {
+      "id": "LEC-018",
+      "tipo": "construccion_palabras",
+      "nivel": 1,
+      "habilidad": "orden_y_segmentacion_silabica",
+      "enunciado": "Escucha la palabra y ordena las sílabas. Toca Listo al terminar.",
+      "estimulo": null,
+      "modoRespuesta": "ordenar_silabas",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "me-sa",
+          "tipoError": null
+        },
+        {
+          "id": "b",
+          "texto": "sa-me",
+          "tipoError": "SIL_INV"
+        },
+        {
+          "id": "c",
+          "texto": "me",
+          "tipoError": "SIL_OMI"
+        }
+      ],
+      "mostrarOpciones": false,
+      "respuestaCorrecta": "me-sa",
+      "respuestaCorrectaId": "a",
+      "etiquetasError": [
+        "SIL_INV",
+        "SIL_OMI"
+      ],
+      "retroalimentacion": "Mesa se forma con me + sa.",
+      "audioObjetivo": "mesa",
+      "fichas": [
+        "sa",
+        "me"
+      ],
+      "etiquetaNoPrevista": "OTRO"
+    },
+    {
+      "id": "LEC-019",
+      "tipo": "construccion_palabras",
+      "nivel": 1,
+      "habilidad": "orden_y_segmentacion_silabica",
+      "enunciado": "Escucha la palabra y ordena las sílabas. Toca Listo al terminar.",
+      "estimulo": null,
+      "modoRespuesta": "ordenar_silabas",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "na-lu",
+          "tipoError": "SIL_INV"
+        },
+        {
+          "id": "b",
+          "texto": "na",
+          "tipoError": "SIL_OMI"
+        },
+        {
+          "id": "c",
+          "texto": "lu-na",
+          "tipoError": null
+        }
+      ],
+      "mostrarOpciones": false,
+      "respuestaCorrecta": "lu-na",
+      "respuestaCorrectaId": "c",
+      "etiquetasError": [
+        "SIL_INV",
+        "SIL_OMI"
+      ],
+      "retroalimentacion": "Luna se forma con lu + na.",
+      "audioObjetivo": "luna",
+      "fichas": [
+        "na",
+        "lu"
+      ],
+      "etiquetaNoPrevista": "OTRO"
+    },
+    {
+      "id": "LEC-020",
+      "tipo": "construccion_palabras",
+      "nivel": 1,
+      "habilidad": "orden_y_segmentacion_silabica",
+      "enunciado": "Escucha la palabra y ordena las sílabas. Toca Listo al terminar.",
+      "estimulo": null,
+      "modoRespuesta": "ordenar_silabas",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "po",
+          "tipoError": "SIL_OMI"
+        },
+        {
+          "id": "b",
+          "texto": "sa-po",
+          "tipoError": null
+        },
+        {
+          "id": "c",
+          "texto": "po-sa",
+          "tipoError": "SIL_INV"
+        }
+      ],
+      "mostrarOpciones": false,
+      "respuestaCorrecta": "sa-po",
+      "respuestaCorrectaId": "b",
+      "etiquetasError": [
+        "SIL_INV",
+        "SIL_OMI"
+      ],
+      "retroalimentacion": "Sapo se forma con sa + po.",
+      "audioObjetivo": "sapo",
+      "fichas": [
+        "po",
+        "sa"
+      ],
+      "etiquetaNoPrevista": "OTRO"
+    },
+    {
+      "id": "LEC-021",
+      "tipo": "construccion_palabras",
+      "nivel": 2,
+      "habilidad": "orden_y_segmentacion_silabica",
+      "enunciado": "Escucha la palabra y ordena las sílabas. Toca Listo al terminar.",
+      "estimulo": null,
+      "modoRespuesta": "ordenar_silabas",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "pa-lo-ma",
+          "tipoError": null
+        },
+        {
+          "id": "b",
+          "texto": "lo-pa-ma",
+          "tipoError": "SIL_INV"
+        },
+        {
+          "id": "c",
+          "texto": "pa-ma",
+          "tipoError": "SIL_OMI"
+        }
+      ],
+      "mostrarOpciones": false,
+      "respuestaCorrecta": "pa-lo-ma",
+      "respuestaCorrectaId": "a",
+      "etiquetasError": [
+        "SIL_INV",
+        "SIL_OMI"
+      ],
+      "retroalimentacion": "Paloma se forma con pa + lo + ma.",
+      "audioObjetivo": "paloma",
+      "fichas": [
+        "lo",
+        "ma",
+        "pa"
+      ],
+      "etiquetaNoPrevista": "OTRO"
+    },
+    {
+      "id": "LEC-022",
+      "tipo": "construccion_palabras",
+      "nivel": 2,
+      "habilidad": "orden_y_segmentacion_silabica",
+      "enunciado": "Escucha la palabra y ordena las sílabas. Toca Listo al terminar.",
+      "estimulo": null,
+      "modoRespuesta": "ordenar_silabas",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "ta-lo-pe",
+          "tipoError": "SIL_INV"
+        },
+        {
+          "id": "b",
+          "texto": "pe-ta",
+          "tipoError": "SIL_OMI"
+        },
+        {
+          "id": "c",
+          "texto": "pe-lo-ta",
+          "tipoError": null
+        }
+      ],
+      "mostrarOpciones": false,
+      "respuestaCorrecta": "pe-lo-ta",
+      "respuestaCorrectaId": "c",
+      "etiquetasError": [
+        "SIL_INV",
+        "SIL_OMI"
+      ],
+      "retroalimentacion": "Pelota se forma con pe + lo + ta.",
+      "audioObjetivo": "pelota",
+      "fichas": [
+        "lo",
+        "ta",
+        "pe"
+      ],
+      "etiquetaNoPrevista": "OTRO"
+    },
+    {
+      "id": "LEC-023",
+      "tipo": "construccion_palabras",
+      "nivel": 2,
+      "habilidad": "orden_y_segmentacion_silabica",
+      "enunciado": "Escucha la palabra y ordena las sílabas. Toca Listo al terminar.",
+      "estimulo": null,
+      "modoRespuesta": "ordenar_silabas",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "ca-sa",
+          "tipoError": "SIL_OMI"
+        },
+        {
+          "id": "b",
+          "texto": "ca-mi-sa",
+          "tipoError": null
+        },
+        {
+          "id": "c",
+          "texto": "mi-ca-sa",
+          "tipoError": "SIL_INV"
+        }
+      ],
+      "mostrarOpciones": false,
+      "respuestaCorrecta": "ca-mi-sa",
+      "respuestaCorrectaId": "b",
+      "etiquetasError": [
+        "SIL_INV",
+        "SIL_OMI"
+      ],
+      "retroalimentacion": "Camisa se forma con ca + mi + sa.",
+      "audioObjetivo": "camisa",
+      "fichas": [
+        "mi",
+        "sa",
+        "ca"
+      ],
+      "etiquetaNoPrevista": "OTRO"
+    },
+    {
+      "id": "LEC-024",
+      "tipo": "construccion_palabras",
+      "nivel": 2,
+      "habilidad": "orden_y_segmentacion_silabica",
+      "enunciado": "Escucha la palabra y ordena las sílabas. Toca Listo al terminar.",
+      "estimulo": null,
+      "modoRespuesta": "ordenar_silabas",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "to-ma-te",
+          "tipoError": null
+        },
+        {
+          "id": "b",
+          "texto": "ma-to-te",
+          "tipoError": "SIL_INV"
+        },
+        {
+          "id": "c",
+          "texto": "to-te",
+          "tipoError": "SIL_OMI"
+        }
+      ],
+      "mostrarOpciones": false,
+      "respuestaCorrecta": "to-ma-te",
+      "respuestaCorrectaId": "a",
+      "etiquetasError": [
+        "SIL_INV",
+        "SIL_OMI"
+      ],
+      "retroalimentacion": "Tomate se forma con to + ma + te.",
+      "audioObjetivo": "tomate",
+      "fichas": [
+        "ma",
+        "te",
+        "to"
+      ],
+      "etiquetaNoPrevista": "OTRO"
+    },
+    {
+      "id": "LEC-025",
+      "tipo": "construccion_palabras",
+      "nivel": 2,
+      "habilidad": "orden_y_segmentacion_silabica",
+      "enunciado": "Escucha la palabra y ordena las sílabas. Toca Listo al terminar.",
+      "estimulo": null,
+      "modoRespuesta": "ordenar_silabas",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "pa-za-to",
+          "tipoError": "SIL_INV"
+        },
+        {
+          "id": "b",
+          "texto": "za-to",
+          "tipoError": "SIL_OMI"
+        },
+        {
+          "id": "c",
+          "texto": "za-pa-to",
+          "tipoError": null
+        }
+      ],
+      "mostrarOpciones": false,
+      "respuestaCorrecta": "za-pa-to",
+      "respuestaCorrectaId": "c",
+      "etiquetasError": [
+        "SIL_INV",
+        "SIL_OMI"
+      ],
+      "retroalimentacion": "Zapato se forma con za + pa + to.",
+      "audioObjetivo": "zapato",
+      "fichas": [
+        "pa",
+        "to",
+        "za"
+      ],
+      "etiquetaNoPrevista": "OTRO"
+    },
+    {
+      "id": "LEC-026",
+      "tipo": "construccion_palabras",
+      "nivel": 3,
+      "habilidad": "orden_y_segmentacion_silabica",
+      "enunciado": "Escucha la palabra y ordena las sílabas. Toca Listo al terminar.",
+      "estimulo": null,
+      "modoRespuesta": "ordenar_silabas",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "cho",
+          "tipoError": "SIL_OMI"
+        },
+        {
+          "id": "b",
+          "texto": "cho-clo",
+          "tipoError": null
+        },
+        {
+          "id": "c",
+          "texto": "clo-cho",
+          "tipoError": "SIL_INV"
+        }
+      ],
+      "mostrarOpciones": false,
+      "respuestaCorrecta": "cho-clo",
+      "respuestaCorrectaId": "b",
+      "etiquetasError": [
+        "SIL_INV",
+        "SIL_OMI"
+      ],
+      "retroalimentacion": "Choclo se forma con cho + clo.",
+      "audioObjetivo": "choclo",
+      "fichas": [
+        "clo",
+        "cho"
+      ],
+      "etiquetaNoPrevista": "OTRO"
+    },
+    {
+      "id": "LEC-027",
+      "tipo": "construccion_palabras",
+      "nivel": 3,
+      "habilidad": "orden_y_segmentacion_silabica",
+      "enunciado": "Escucha la palabra y ordena las sílabas. Toca Listo al terminar.",
+      "estimulo": null,
+      "modoRespuesta": "ordenar_silabas",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "pla-za",
+          "tipoError": null
+        },
+        {
+          "id": "b",
+          "texto": "za-pla",
+          "tipoError": "SIL_INV"
+        },
+        {
+          "id": "c",
+          "texto": "pla",
+          "tipoError": "SIL_OMI"
+        }
+      ],
+      "mostrarOpciones": false,
+      "respuestaCorrecta": "pla-za",
+      "respuestaCorrectaId": "a",
+      "etiquetasError": [
+        "SIL_INV",
+        "SIL_OMI"
+      ],
+      "retroalimentacion": "Plaza se forma con pla + za.",
+      "audioObjetivo": "plaza",
+      "fichas": [
+        "za",
+        "pla"
+      ],
+      "etiquetaNoPrevista": "OTRO"
+    },
+    {
+      "id": "LEC-028",
+      "tipo": "construccion_palabras",
+      "nivel": 3,
+      "habilidad": "orden_y_segmentacion_silabica",
+      "enunciado": "Escucha la palabra y ordena las sílabas. Toca Listo al terminar.",
+      "estimulo": null,
+      "modoRespuesta": "ordenar_silabas",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "pa-chom",
+          "tipoError": "SIL_INV"
+        },
+        {
+          "id": "b",
+          "texto": "pa",
+          "tipoError": "SIL_OMI"
+        },
+        {
+          "id": "c",
+          "texto": "chom-pa",
+          "tipoError": null
+        }
+      ],
+      "mostrarOpciones": false,
+      "respuestaCorrecta": "chom-pa",
+      "respuestaCorrectaId": "c",
+      "etiquetasError": [
+        "SIL_INV",
+        "SIL_OMI"
+      ],
+      "retroalimentacion": "Chompa se forma con chom + pa.",
+      "audioObjetivo": "chompa",
+      "fichas": [
+        "pa",
+        "chom"
+      ],
+      "etiquetaNoPrevista": "OTRO"
+    },
+    {
+      "id": "LEC-029",
+      "tipo": "construccion_palabras",
+      "nivel": 3,
+      "habilidad": "orden_y_segmentacion_silabica",
+      "enunciado": "Escucha la palabra y ordena las sílabas. Toca Listo al terminar.",
+      "estimulo": null,
+      "modoRespuesta": "ordenar_silabas",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "zo",
+          "tipoError": "SIL_OMI"
+        },
+        {
+          "id": "b",
+          "texto": "bra-zo",
+          "tipoError": null
+        },
+        {
+          "id": "c",
+          "texto": "zo-bra",
+          "tipoError": "SIL_INV"
+        }
+      ],
+      "mostrarOpciones": false,
+      "respuestaCorrecta": "bra-zo",
+      "respuestaCorrectaId": "b",
+      "etiquetasError": [
+        "SIL_INV",
+        "SIL_OMI"
+      ],
+      "retroalimentacion": "Brazo se forma con bra + zo.",
+      "audioObjetivo": "brazo",
+      "fichas": [
+        "zo",
+        "bra"
+      ],
+      "etiquetaNoPrevista": "OTRO"
+    },
+    {
+      "id": "LEC-030",
+      "tipo": "construccion_palabras",
+      "nivel": 3,
+      "habilidad": "orden_y_segmentacion_silabica",
+      "enunciado": "Escucha la palabra y ordena las sílabas. Toca Listo al terminar.",
+      "estimulo": null,
+      "modoRespuesta": "ordenar_silabas",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "es-tre-lla",
+          "tipoError": null
+        },
+        {
+          "id": "b",
+          "texto": "tre-es-lla",
+          "tipoError": "SIL_INV"
+        },
+        {
+          "id": "c",
+          "texto": "es-lla",
+          "tipoError": "SIL_OMI"
+        }
+      ],
+      "mostrarOpciones": false,
+      "respuestaCorrecta": "es-tre-lla",
+      "respuestaCorrectaId": "a",
+      "etiquetasError": [
+        "SIL_INV",
+        "SIL_OMI"
+      ],
+      "retroalimentacion": "Estrella se forma con es + tre + lla.",
+      "audioObjetivo": "estrella",
+      "fichas": [
+        "tre",
+        "lla",
+        "es"
+      ],
+      "etiquetaNoPrevista": "OTRO"
+    },
+    {
+      "id": "LEC-031",
+      "tipo": "lectura_escritura",
+      "nivel": 1,
+      "habilidad": "completar_letra",
+      "enunciado": "Escucha la palabra. Elige la letra que falta.",
+      "estimulo": "pa_o",
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "d",
+          "tipoError": "LET_SUB"
+        },
+        {
+          "id": "b",
+          "texto": "s",
+          "tipoError": "LET_SUB"
+        },
+        {
+          "id": "c",
+          "texto": "t",
+          "tipoError": null
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "t",
+      "respuestaCorrectaId": "c",
+      "etiquetasError": [
+        "LET_SUB"
+      ],
+      "retroalimentacion": "La palabra completa es pato.",
+      "audioObjetivo": "pato"
+    },
+    {
+      "id": "LEC-032",
+      "tipo": "lectura_escritura",
+      "nivel": 1,
+      "habilidad": "completar_letra",
+      "enunciado": "Escucha la palabra. Elige la letra que falta.",
+      "estimulo": "m_sa",
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "u",
+          "tipoError": "LET_SUB"
+        },
+        {
+          "id": "b",
+          "texto": "e",
+          "tipoError": null
+        },
+        {
+          "id": "c",
+          "texto": "i",
+          "tipoError": "LET_SUB"
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "e",
+      "respuestaCorrectaId": "b",
+      "etiquetasError": [
+        "LET_SUB"
+      ],
+      "retroalimentacion": "La palabra completa es mesa.",
+      "audioObjetivo": "mesa"
+    },
+    {
+      "id": "LEC-033",
+      "tipo": "lectura_escritura",
+      "nivel": 1,
+      "habilidad": "completar_letra",
+      "enunciado": "Escucha la palabra. Elige la letra que falta.",
+      "estimulo": "lu_a",
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "n",
+          "tipoError": null
+        },
+        {
+          "id": "b",
+          "texto": "m",
+          "tipoError": "LET_SUB"
+        },
+        {
+          "id": "c",
+          "texto": "s",
+          "tipoError": "LET_SUB"
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "n",
+      "respuestaCorrectaId": "a",
+      "etiquetasError": [
+        "LET_SUB"
+      ],
+      "retroalimentacion": "La palabra completa es luna.",
+      "audioObjetivo": "luna"
+    },
+    {
+      "id": "LEC-034",
+      "tipo": "lectura_escritura",
+      "nivel": 1,
+      "habilidad": "completar_letra",
+      "enunciado": "Escucha la palabra. Elige la letra que falta.",
+      "estimulo": "_edo",
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "b",
+          "tipoError": "VIS_BD"
+        },
+        {
+          "id": "b",
+          "texto": "p",
+          "tipoError": "LET_SUB"
+        },
+        {
+          "id": "c",
+          "texto": "d",
+          "tipoError": null
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "d",
+      "respuestaCorrectaId": "c",
+      "etiquetasError": [
+        "VIS_BD",
+        "LET_SUB"
+      ],
+      "retroalimentacion": "La palabra completa es dedo.",
+      "audioObjetivo": "dedo"
+    },
+    {
+      "id": "LEC-035",
+      "tipo": "lectura_escritura",
+      "nivel": 1,
+      "habilidad": "completar_letra",
+      "enunciado": "Escucha la palabra. Elige la letra que falta.",
+      "estimulo": "_oca",
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "p",
+          "tipoError": "LET_SUB"
+        },
+        {
+          "id": "b",
+          "texto": "b",
+          "tipoError": null
+        },
+        {
+          "id": "c",
+          "texto": "d",
+          "tipoError": "VIS_BD"
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "b",
+      "respuestaCorrectaId": "b",
+      "etiquetasError": [
+        "VIS_BD",
+        "LET_SUB"
+      ],
+      "retroalimentacion": "La palabra completa es boca.",
+      "audioObjetivo": "boca"
+    },
+    {
+      "id": "LEC-036",
+      "tipo": "lectura_escritura",
+      "nivel": 2,
+      "habilidad": "completar_silaba",
+      "enunciado": "Escucha la palabra y lee las sílabas. Elige la que falta.",
+      "estimulo": "__-nua",
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "qui",
+          "tipoError": null
+        },
+        {
+          "id": "b",
+          "texto": "ki",
+          "tipoError": "ORT"
+        },
+        {
+          "id": "c",
+          "texto": "que",
+          "tipoError": "SIL_SUB"
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "qui",
+      "respuestaCorrectaId": "a",
+      "etiquetasError": [
+        "ORT",
+        "SIL_SUB"
+      ],
+      "retroalimentacion": "La palabra completa es quinua.",
+      "audioObjetivo": "quinua"
+    },
+    {
+      "id": "LEC-037",
+      "tipo": "lectura_escritura",
+      "nivel": 2,
+      "habilidad": "completar_silaba",
+      "enunciado": "Escucha la palabra y lee las sílabas. Elige la que falta.",
+      "estimulo": "__-ma",
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "ya",
+          "tipoError": "ORT"
+        },
+        {
+          "id": "b",
+          "texto": "la",
+          "tipoError": "SIL_SUB"
+        },
+        {
+          "id": "c",
+          "texto": "lla",
+          "tipoError": null
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "lla",
+      "respuestaCorrectaId": "c",
+      "etiquetasError": [
+        "ORT",
+        "SIL_SUB"
+      ],
+      "retroalimentacion": "La palabra completa es llama.",
+      "audioObjetivo": "llama"
+    },
+    {
+      "id": "LEC-038",
+      "tipo": "lectura_escritura",
+      "nivel": 2,
+      "habilidad": "completar_silaba",
+      "enunciado": "Escucha la palabra y lee las sílabas. Elige la que falta.",
+      "estimulo": "cho-__",
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "col",
+          "tipoError": "LET_INV"
+        },
+        {
+          "id": "b",
+          "texto": "clo",
+          "tipoError": null
+        },
+        {
+          "id": "c",
+          "texto": "co",
+          "tipoError": "LET_OMI"
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "clo",
+      "respuestaCorrectaId": "b",
+      "etiquetasError": [
+        "LET_OMI",
+        "LET_INV"
+      ],
+      "retroalimentacion": "La palabra completa es choclo.",
+      "audioObjetivo": "choclo"
+    },
+    {
+      "id": "LEC-039",
+      "tipo": "lectura_escritura",
+      "nivel": 2,
+      "habilidad": "completar_silaba",
+      "enunciado": "Escucha la palabra y lee las sílabas. Elige la que falta.",
+      "estimulo": "pe-__-ta",
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "lo",
+          "tipoError": null
+        },
+        {
+          "id": "b",
+          "texto": "la",
+          "tipoError": "SIL_SUB"
+        },
+        {
+          "id": "c",
+          "texto": "ol",
+          "tipoError": "LET_INV"
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "lo",
+      "respuestaCorrectaId": "a",
+      "etiquetasError": [
+        "SIL_SUB",
+        "LET_INV"
+      ],
+      "retroalimentacion": "La palabra completa es pelota.",
+      "audioObjetivo": "pelota"
+    },
+    {
+      "id": "LEC-040",
+      "tipo": "lectura_escritura",
+      "nivel": 2,
+      "habilidad": "completar_silaba",
+      "enunciado": "Escucha la palabra y lee las sílabas. Elige la que falta.",
+      "estimulo": "ca-__-sa",
+      "modoRespuesta": "seleccion",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "ni",
+          "tipoError": "SIL_SUB"
+        },
+        {
+          "id": "b",
+          "texto": "im",
+          "tipoError": "LET_INV"
+        },
+        {
+          "id": "c",
+          "texto": "mi",
+          "tipoError": null
+        }
+      ],
+      "mostrarOpciones": true,
+      "respuestaCorrecta": "mi",
+      "respuestaCorrectaId": "c",
+      "etiquetasError": [
+        "SIL_SUB",
+        "LET_INV"
+      ],
+      "retroalimentacion": "La palabra completa es camisa.",
+      "audioObjetivo": "camisa"
+    },
+    {
+      "id": "LEC-041",
+      "tipo": "lectura_escritura",
+      "nivel": 3,
+      "habilidad": "escritura_palabra",
+      "enunciado": "Escucha la palabra y escríbela completa.",
+      "estimulo": null,
+      "modoRespuesta": "escritura",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "bato",
+          "tipoError": "LET_SUB"
+        },
+        {
+          "id": "b",
+          "texto": "pato",
+          "tipoError": null
+        },
+        {
+          "id": "c",
+          "texto": "pao",
+          "tipoError": "LET_OMI"
+        }
+      ],
+      "mostrarOpciones": false,
+      "respuestaCorrecta": "pato",
+      "respuestaCorrectaId": "b",
+      "etiquetasError": [
+        "LET_OMI",
+        "LET_SUB"
+      ],
+      "retroalimentacion": "La palabra se escribe pato.",
+      "audioObjetivo": "pato",
+      "etiquetaNoPrevista": "OTRO"
+    },
+    {
+      "id": "LEC-042",
+      "tipo": "lectura_escritura",
+      "nivel": 3,
+      "habilidad": "escritura_palabra",
+      "enunciado": "Escucha la palabra y escríbela completa.",
+      "estimulo": null,
+      "modoRespuesta": "escritura",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "sol",
+          "tipoError": null
+        },
+        {
+          "id": "b",
+          "texto": "slo",
+          "tipoError": "LET_INV"
+        },
+        {
+          "id": "c",
+          "texto": "so",
+          "tipoError": "LET_OMI"
+        }
+      ],
+      "mostrarOpciones": false,
+      "respuestaCorrecta": "sol",
+      "respuestaCorrectaId": "a",
+      "etiquetasError": [
+        "LET_INV",
+        "LET_OMI"
+      ],
+      "retroalimentacion": "La palabra se escribe sol.",
+      "audioObjetivo": "sol",
+      "etiquetaNoPrevista": "OTRO"
+    },
+    {
+      "id": "LEC-043",
+      "tipo": "lectura_escritura",
+      "nivel": 3,
+      "habilidad": "escritura_palabra",
+      "enunciado": "Escucha la palabra y escríbela completa.",
+      "estimulo": null,
+      "modoRespuesta": "escritura",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "yama",
+          "tipoError": "ORT"
+        },
+        {
+          "id": "b",
+          "texto": "lama",
+          "tipoError": "LET_OMI"
+        },
+        {
+          "id": "c",
+          "texto": "llama",
+          "tipoError": null
+        }
+      ],
+      "mostrarOpciones": false,
+      "respuestaCorrecta": "llama",
+      "respuestaCorrectaId": "c",
+      "etiquetasError": [
+        "ORT",
+        "LET_OMI"
+      ],
+      "retroalimentacion": "La palabra se escribe llama.",
+      "audioObjetivo": "llama",
+      "etiquetaNoPrevista": "OTRO"
+    },
+    {
+      "id": "LEC-044",
+      "tipo": "lectura_escritura",
+      "nivel": 3,
+      "habilidad": "escritura_palabra",
+      "enunciado": "Escucha la palabra y escríbela completa.",
+      "estimulo": null,
+      "modoRespuesta": "escritura",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "chocol",
+          "tipoError": "LET_INV"
+        },
+        {
+          "id": "b",
+          "texto": "choclo",
+          "tipoError": null
+        },
+        {
+          "id": "c",
+          "texto": "choco",
+          "tipoError": "LET_OMI"
+        }
+      ],
+      "mostrarOpciones": false,
+      "respuestaCorrecta": "choclo",
+      "respuestaCorrectaId": "b",
+      "etiquetasError": [
+        "LET_OMI",
+        "LET_INV"
+      ],
+      "retroalimentacion": "La palabra se escribe choclo.",
+      "audioObjetivo": "choclo",
+      "etiquetaNoPrevista": "OTRO"
+    },
+    {
+      "id": "LEC-045",
+      "tipo": "lectura_escritura",
+      "nivel": 3,
+      "habilidad": "escritura_palabra",
+      "enunciado": "Escucha la palabra y escríbela completa.",
+      "estimulo": null,
+      "modoRespuesta": "escritura",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "chompa",
+          "tipoError": null
+        },
+        {
+          "id": "b",
+          "texto": "chopa",
+          "tipoError": "LET_OMI"
+        },
+        {
+          "id": "c",
+          "texto": "chomta",
+          "tipoError": "LET_SUB"
+        }
+      ],
+      "mostrarOpciones": false,
+      "respuestaCorrecta": "chompa",
+      "respuestaCorrectaId": "a",
+      "etiquetasError": [
+        "LET_OMI",
+        "LET_SUB"
+      ],
+      "retroalimentacion": "La palabra se escribe chompa.",
+      "audioObjetivo": "chompa",
+      "etiquetaNoPrevista": "OTRO"
+    }
+  ]
+}
